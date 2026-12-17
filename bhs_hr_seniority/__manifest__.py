@@ -2,7 +2,7 @@
     'name': "Employee Seniority Tracker",
     'author': 'Bac Ha Software',
     'category': 'HR',
-    'version': '19.0.1.0',
+    'version': '20.0.1.0.0',
     'summary': 'Add seniority to employee',
     'description': "Change note name when changing memo",
     'depends': ['base', 'hr'],

@@ -1,6 +1,4 @@
-import datetime
-from datetime import datetime, timedelta
-from _datetime import date, datetime
+from datetime import date
 from odoo import models, fields, api, _
 
 
@@ -12,6 +10,7 @@ class Bhseniority(models.Model):
         string='First Date',
         compute='_compute_joining_first_date',
         store=True,
+        groups='hr.group_hr_user',
     )
 
     def _compute_seniority(self):
