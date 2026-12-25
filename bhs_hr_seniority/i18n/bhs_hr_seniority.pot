@@ -26,7 +26,25 @@ msgstr ""
 #. odoo-python
 #: code:addons/bhs_hr_seniority/models/seniority.py:0
 #, python-format
-msgid "%s years %s months"
+msgid "%s years"
+msgstr ""
+
+#. module: bhs_hr_seniority
+#. odoo-python
+#: code:addons/bhs_hr_seniority/models/seniority.py:0
+msgid "1 month"
+msgstr ""
+
+#. module: bhs_hr_seniority
+#. odoo-python
+#: code:addons/bhs_hr_seniority/models/seniority.py:0
+msgid "1 year"
+msgstr ""
+
+#. module: bhs_hr_seniority
+#. odoo-python
+#: code:addons/bhs_hr_seniority/models/seniority.py:0
+msgid "Not started"
 msgstr ""
 
 #. module: bhs_hr_seniority

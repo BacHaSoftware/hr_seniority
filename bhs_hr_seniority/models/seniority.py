@@ -18,13 +18,16 @@ class Bhseniority(models.Model):
             today = date.today()
             if rec.joining_first_date:
                 days = (today - rec.joining_first_date).days
-                if days < 365:
-                    month = int(days) // 30
-                    rec.seniority = _('%s months', month)
-                else:
-                    year = int(days) // 365
-                    month = (int(days) - year * 365) // 30
-                    rec.seniority = _('%s years %s months', year, month)
+                if days < 0:
+                    rec.seniority = _('Not started')
+                    continue
+                year, month = days // 365, days % 365 // 30
+                texts = []
+                if year:
+                    texts.append(_('1 year') if year == 1 else _('%s years', year))
+                if month or not year:
+                    texts.append(_('1 month') if month == 1 else _('%s months', month))
+                rec.seniority = ' '.join(texts)
             else:
                 rec.seniority = 'Not define'
 
