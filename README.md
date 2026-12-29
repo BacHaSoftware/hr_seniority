@@ -54,7 +54,7 @@
 
 <div align="left">
     <a href="https://github.com/BacHaSoftware/hr_seniority">
-        <img src="/bhs_hr_seniority/static/description/imgs/screen/sen.png" alt="Setting">
+        <img src="/bhs_hr_seniority/static/description/imgs/screen/crop_2.png" alt="Setting">
     </a>
 </div>
 
